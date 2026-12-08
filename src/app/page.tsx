@@ -251,13 +251,6 @@ export default function Home() {
                 </div>
               ))}
             </div>
-
-            <Link
-              href="/about"
-              className="mt-10 inline-block font-display tracking-widest uppercase bg-[#a60303] hover:bg-[#cc0404] text-white px-8 py-4 text-sm transition-colors duration-200"
-            >
-              Our Story
-            </Link>
           </div>
         </div>
       </section>

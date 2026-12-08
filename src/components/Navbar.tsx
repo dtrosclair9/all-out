@@ -18,7 +18,6 @@ const topLinks = [
   { href: "/", label: "Home" },
   { href: "/gallery", label: "Gallery" },
   { href: "/locations", label: "Locations" },
-  { href: "/about", label: "About" },
   { href: "/franchise", label: "Franchise" },
   { href: "/contact", label: "Contact" },
 ];

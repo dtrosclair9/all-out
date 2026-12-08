@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 
 type FormState = "idle" | "submitting" | "success" | "error";
 
@@ -521,12 +520,6 @@ export default function FranchisePage() {
           >
             (225) 251-9184
           </a>
-          <Link
-            href="/about"
-            className="font-display tracking-widest uppercase border border-white/50 text-white/80 hover:border-white hover:text-white px-8 py-4 text-sm transition-colors duration-200"
-          >
-            Meet the Founders →
-          </Link>
         </div>
       </section>
     </>

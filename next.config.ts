@@ -16,6 +16,12 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      // About page removed at the client's request (2026-12-08)
+      { source: "/about", destination: "/", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
